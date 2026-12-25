@@ -1,16 +1,17 @@
-# Scale institutional knowledge using Copilot Spaces
+# OctoAcme Project Management Documentation
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+OctoAcme moves work through initiation, planning, execution, release, and retrospective. Teams validate the business need and success measures, align stakeholders, plan a prioritized backlog with dependencies and risks, deliver iteratively with regular tracking and quality checks, deploy with verification and rollback plans, and capture improvements after milestones or incidents.
 
-Hey sanathp1977!
+Use this repository as a shared starting point for consistent project delivery. Each document covers one stage or supporting practice in the OctoAcme process.
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+## Process Documents
 
-Remember, it's self-paced so feel free to take a break! ☕️
-
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/sanathp1977/skills-scale-institutional-knowledge-using-copilot-spaces/issues/1)
-
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+- [Project Management Overview](docs/octoacme-project-management-overview.md)
+- [Project Initiation](docs/octoacme-project-initiation.md)
+- [Project Planning](docs/octoacme-project-planning.md)
+- [Execution and Tracking](docs/octoacme-execution-and-tracking.md)
+- [Risks and Communication](docs/octoacme-risks-and-communication.md)
+- [Release and Deployment](docs/octoacme-release-and-deployment.md)
+- [Retrospective and Continuous Improvement](docs/octoacme-retrospective-and-continuous-improvement.md)
+- [Roles and Personas](docs/octoacme-roles-and-personas.md)
 
